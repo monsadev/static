@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Business Analyst Roadmap 2026 with AI Skills — Free Live Masterclass | WsCube Tech</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<style>
+/* ═══════════════════════════════════════ TOKENS */
+:root{
+  --blue:#1B4FE4;--blue-dk:#1240C7;--blue-dkr:#0C2F9A;
+  --blue-xl:#EEF3FF;--blue-2:#3B6FF0;
+  --orange:#FF6B00;--orange-h:#FF8533;
+  --gold:#F59E0B;--gold-lt:#FCD34D;
+  --green:#10B981;--red:#EF4444;
+  --white:#FFFFFF;--off:#F8FAFF;
+  --text:#0F172A;--text-2:#334155;--text-3:#64748B;--text-4:#94A3B8;
+  --bdr:#E2E8F0;
+  --r:10px;--r-lg:16px;--r-xl:22px;
+  --sh:0 1px 3px rgba(0,0,0,.06),0 4px 16px rgba(27,79,228,.08);
+  --sh-lg:0 8px 32px rgba(27,79,228,.15),0 2px 8px rgba(0,0,0,.06);
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;background:var(--white);color:var(--text);overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+a{text-decoration:none;}
+::selection{background:rgba(27,79,228,.15);}
+::-webkit-scrollbar{width:3px;}
+::-webkit-scrollbar-thumb{background:var(--blue);border-radius:3px;}
+
+/* ═══════════════════════════════════════ TOP TICKER */
+.topbar{background:var(--blue);padding:9px 0;overflow:hidden;position:relative;z-index:100;}
+.topbar-track{display:flex;gap:60px;animation:toproll 22s linear infinite;width:max-content;white-space:nowrap;}
+@keyframes toproll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.topbar-item{font-size:12px;font-weight:600;color:rgba(255,255,255,.9);display:flex;align-items:center;gap:6px;letter-spacing:.2px;}
+.dot{width:5px;height:5px;border-radius:50%;}
+.dot-g{background:#4ade80;animation:blink 1.5s ease-in-out infinite;}
+.dot-y{background:var(--gold-lt);}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+
+/* ═══════════════════════════════════════ HERO */
+.hero{
+  min-height:100svh;
+  background:linear-gradient(145deg,#0D1B54 0%,#1240C7 30%,#1B4FE4 55%,#2460F8 75%,#1B4FE4 100%);
+  position:relative;overflow:hidden;display:flex;align-items:center;
+  padding:48px 24px 52px;
+}
+.mesh{position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 700px 500px at 85% 20%,rgba(99,102,241,.25) 0%,transparent 60%),
+    radial-gradient(ellipse 500px 400px at 10% 80%,rgba(59,130,246,.2) 0%,transparent 60%),
+    radial-gradient(ellipse 400px 300px at 50% 110%,rgba(255,107,0,.1) 0%,transparent 60%);}
+.hero-dots{position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);
+  background-size:32px 32px;
+  mask-image:radial-gradient(ellipse 100% 100% at 50% 50%,black 40%,transparent 100%);}
+.ring{position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.06);
+  animation:expand 8s ease-in-out infinite;pointer-events:none;z-index:0;}
+.ring:nth-child(1){width:600px;height:600px;top:-200px;right:-100px;animation-delay:0s;}
+.ring:nth-child(2){width:900px;height:900px;top:-350px;right:-300px;animation-delay:2s;}
+.ring:nth-child(3){width:400px;height:400px;bottom:-150px;left:-100px;animation-delay:4s;}
+@keyframes expand{0%,100%{opacity:.4;transform:scale(1)}50%{opacity:.8;transform:scale(1.04)}}
+
+.hero-inner{max-width:1180px;margin:0 auto;width:100%;
+  display:grid;grid-template-columns:1fr 400px;gap:48px;align-items:center;position:relative;z-index:2;}
+
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  backdrop-filter:blur(8px);color:#fff;font-size:11.5px;font-weight:600;
+  padding:7px 16px;border-radius:30px;margin-bottom:22px;letter-spacing:.6px;text-transform:uppercase;}
+.live-dot{width:7px;height:7px;background:#4ade80;border-radius:50%;animation:blink 1.5s infinite;flex-shrink:0;}
+
+.hero h1{font-size:clamp(34px,4.5vw,60px);font-weight:900;line-height:1.08;
+  letter-spacing:-2px;color:#fff;margin-bottom:18px;}
+.line-gold{background:linear-gradient(90deg,#FCD34D,#F59E0B,#FBBF24);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.line-accent{background:linear-gradient(90deg,#93C5FD,#60A5FA);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+
+.hero-sub{font-size:16px;color:rgba(255,255,255,.78);line-height:1.7;
+  max-width:520px;margin-bottom:28px;font-weight:400;}
+
+.reg-counter{display:inline-flex;align-items:center;gap:10px;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);
+  backdrop-filter:blur(8px);border-radius:30px;padding:8px 16px 8px 10px;margin-bottom:24px;}
+.avatar-stack{display:flex;}
+.av{width:28px;height:28px;border-radius:50%;border:2px solid rgba(255,255,255,.3);
+  margin-left:-8px;font-size:11px;display:flex;align-items:center;justify-content:center;
+  color:#fff;font-weight:700;}
+.av:first-child{margin-left:0;}
+.av-1{background:linear-gradient(135deg,#6366F1,#4F46E5);}
+.av-2{background:linear-gradient(135deg,#10B981,#059669);}
+.av-3{background:linear-gradient(135deg,#F59E0B,#D97706);}
+.av-4{background:linear-gradient(135deg,#EF4444,#DC2626);}
+.av-5{background:linear-gradient(135deg,#1B4FE4,#1240C7);}
+.reg-text{font-size:12.5px;color:rgba(255,255,255,.85);font-weight:600;}
+.reg-text strong{color:#FCD34D;}
+
+.event-pills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px;}
+.pill{display:flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);
+  backdrop-filter:blur(8px);border-radius:9px;padding:9px 14px;}
+.pill-icon{font-size:17px;}
+.pill-label{font-size:10px;color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.6px;font-weight:600;}
+.pill-val{font-size:13px;color:#fff;font-weight:700;margin-top:1px;}
+.pill-free{background:linear-gradient(135deg,#059669,#10B981);border:none;}
+.pill-free .pill-val{font-size:16px;letter-spacing:1px;}
+
+.trust-row{display:flex;align-items:center;gap:16px;flex-wrap:wrap;}
+.trust-item{display:flex;align-items:center;gap:7px;font-size:13px;color:rgba(255,255,255,.7);font-weight:500;}
+.ti{color:#4ade80;font-size:14px;}
+.trust-sep{width:1px;height:14px;background:rgba(255,255,255,.2);}
+
+/* reg card */
+.reg-card{background:rgba(255,255,255,.97);border-radius:var(--r-xl);padding:30px 26px;
+  box-shadow:0 24px 80px rgba(0,0,0,.3),0 0 0 1px rgba(255,255,255,.1);position:relative;overflow:hidden;}
+.reg-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;
+  background:linear-gradient(90deg,var(--orange),var(--gold),var(--blue));}
+.reg-card-label{display:inline-flex;align-items:center;gap:6px;
+  background:#FFF7ED;border:1px solid #FED7AA;color:var(--orange);
+  font-size:11px;font-weight:700;padding:4px 12px;border-radius:20px;
+  margin-bottom:12px;text-transform:uppercase;letter-spacing:.5px;}
+.reg-card h3{font-size:17px;font-weight:800;color:var(--text);margin-bottom:4px;line-height:1.25;letter-spacing:-.3px;}
+.reg-card-sub{font-size:12.5px;color:var(--text-3);margin-bottom:16px;}
+.mentor-mini{display:flex;align-items:center;gap:10px;
+  background:var(--blue-xl);border-radius:10px;padding:11px 13px;
+  margin-bottom:16px;border:1px solid rgba(27,79,228,.12);}
+.mentor-av{width:38px;height:38px;border-radius:50%;
+  background:linear-gradient(135deg,var(--blue),var(--blue-dk));
+  display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;}
+.mentor-nm{font-size:13px;font-weight:700;color:var(--text);}
+.mentor-rl{font-size:11.5px;color:var(--blue);font-weight:600;}
+.form-group{margin-bottom:11px;}
+.form-label{font-size:12px;font-weight:600;color:var(--text-2);margin-bottom:5px;display:block;}
+.form-input{width:100%;padding:11px 14px;background:var(--off);
+  border:1.5px solid var(--bdr);border-radius:8px;font-family:'Inter',sans-serif;
+  font-size:14px;color:var(--text);outline:none;transition:all .2s;}
+.form-input:focus{border-color:var(--blue);background:#fff;box-shadow:0 0 0 3px rgba(27,79,228,.1);}
+.form-input::placeholder{color:var(--text-4);}
+.btn-register{width:100%;padding:14px;
+  background:linear-gradient(135deg,var(--orange),#E55A00);color:#fff;
+  font-family:'Inter',sans-serif;font-size:15px;font-weight:700;
+  border:none;border-radius:9px;cursor:pointer;transition:all .2s;margin-top:4px;
+  box-shadow:0 4px 16px rgba(255,107,0,.35);
+  display:flex;align-items:center;justify-content:center;gap:8px;}
+.btn-register:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,107,0,.4);}
+.form-disclaimer{text-align:center;font-size:11px;color:var(--text-4);margin-top:9px;line-height:1.5;}
+.form-disclaimer strong{color:var(--green);}
+
+/* ═══════════════════════════════════════ COUNTDOWN — REDESIGNED */
+.cd-section{
+  background:linear-gradient(135deg,#0D1B54 0%,#1240C7 50%,#1B4FE4 100%);
+  padding:44px 24px;position:relative;overflow:hidden;}
+.cd-section::before{content:'';position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:28px 28px;pointer-events:none;}
+.cd-inner-wrap{max-width:800px;margin:0 auto;position:relative;z-index:1;}
+.cd-header{text-align:center;margin-bottom:32px;}
+.cd-header-tag{display:inline-flex;align-items:center;gap:7px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  color:rgba(255,255,255,.85);font-size:11px;font-weight:700;
+  padding:6px 14px;border-radius:20px;margin-bottom:12px;
+  text-transform:uppercase;letter-spacing:1px;}
+.pulse-ring{width:8px;height:8px;background:#4ade80;border-radius:50%;
+  box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:pulse-anim 2s infinite;}
+@keyframes pulse-anim{0%{box-shadow:0 0 0 0 rgba(74,222,128,.6)}70%{box-shadow:0 0 0 8px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.cd-header h3{font-size:clamp(18px,3vw,26px);font-weight:800;color:#fff;letter-spacing:-.5px;margin-bottom:6px;}
+.cd-header p{font-size:13.5px;color:rgba(255,255,255,.6);}
+
+.cd-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+.cd-unit{
+  background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:16px;padding:22px 12px 18px;
+  text-align:center;position:relative;overflow:hidden;
+  transition:transform .2s;}
+.cd-unit:hover{transform:translateY(-2px);}
+.cd-unit::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent);}
+.cd-num{font-size:clamp(36px,6vw,58px);font-weight:900;color:#fff;display:block;
+  line-height:1;letter-spacing:-2px;font-variant-numeric:tabular-nums;}
+.cd-sep-dot{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding-top:14px;}
+.cd-sep-dot span{width:5px;height:5px;background:rgba(255,255,255,.4);border-radius:50;display:block;}
+.cd-lbl{font-size:11px;color:rgba(255,255,255,.45);margin-top:8px;letter-spacing:1.5px;text-transform:uppercase;font-weight:600;}
+.cd-event-strip{
+  margin-top:24px;display:flex;align-items:center;justify-content:center;
+  gap:8px;flex-wrap:wrap;}
+.cd-ev-chip{display:flex;align-items:center;gap:6px;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);
+  border-radius:30px;padding:7px 16px;font-size:12.5px;font-weight:600;color:rgba(255,255,255,.8);}
+.cd-ev-chip .chip-icon{font-size:14px;}
+.cd-ev-free{background:linear-gradient(135deg,rgba(16,185,129,.25),rgba(5,150,105,.2));
+  border-color:rgba(16,185,129,.4);color:#6EE7B7;}
+
+/* ═══════════════════════════════════════ SECTIONS */
+.sec{padding:72px 24px;}
+.sec-in{max-width:1140px;margin:0 auto;}
+.tag{display:inline-flex;align-items:center;gap:6px;background:var(--blue-xl);
+  color:var(--blue);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;
+  padding:5px 14px;border-radius:30px;margin-bottom:12px;border:1px solid rgba(27,79,228,.15);}
+.ttl{font-size:clamp(24px,3.2vw,38px);font-weight:900;color:var(--text);
+  letter-spacing:-1px;line-height:1.18;margin-bottom:12px;}
+.ttl .hl{color:var(--blue);}
+.ttl .hl-o{color:var(--orange);}
+.sub{font-size:15.5px;color:var(--text-3);line-height:1.75;max-width:560px;font-weight:400;}
+.ctr{text-align:center;}
+.ctr .sub{margin:0 auto;}
+
+/* ═══════════════════════════════════════ WHY JOIN */
+.why-sec{background:var(--off);}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:40px;}
+.why-card{background:var(--white);border:1.5px solid var(--bdr);border-radius:var(--r-lg);
+  padding:24px 20px;box-shadow:var(--sh);transition:all .25s;position:relative;overflow:hidden;}
+.why-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--blue),var(--blue-2));
+  transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.4,0,.2,1);}
+.why-card:hover{border-color:rgba(27,79,228,.25);transform:translateY(-5px);box-shadow:var(--sh-lg);}
+.why-card:hover::after{transform:scaleX(1);}
+.why-icon-box{width:46px;height:46px;background:linear-gradient(135deg,var(--blue-xl),#DCE8FF);
+  border-radius:12px;display:flex;align-items:center;justify-content:center;
+  font-size:21px;margin-bottom:14px;border:1px solid rgba(27,79,228,.1);}
+.why-card h3{font-size:15px;font-weight:700;color:var(--text);margin-bottom:7px;letter-spacing:-.2px;}
+.why-card p{font-size:13px;color:var(--text-3);line-height:1.65;}
+
+/* ═══════════════════════════════════════ MENTOR */
+.mentor-sec{background:var(--white);}
+.mentor-layout{display:grid;grid-template-columns:340px 1fr;gap:60px;align-items:center;}
+.mentor-card-wrap{position:relative;}
+.mentor-img-card{background:linear-gradient(145deg,#EEF3FF 0%,#DCE8FF 100%);
+  border-radius:var(--r-xl);border:2px solid rgba(27,79,228,.12);aspect-ratio:1;
+  display:flex;align-items:center;justify-content:center;font-size:96px;
+  position:relative;overflow:hidden;box-shadow:var(--sh-lg);}
+.mentor-img-card::before{content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse at 70% 30%,rgba(27,79,228,.08),transparent);}
+.mentor-float-1{position:absolute;bottom:-12px;right:14px;background:var(--blue);color:#fff;
+  font-size:12px;font-weight:700;padding:9px 15px;border-radius:10px;
+  box-shadow:0 6px 20px rgba(27,79,228,.3);white-space:nowrap;}
+.mentor-float-2{position:absolute;top:16px;left:-16px;background:var(--white);
+  border:1.5px solid var(--bdr);padding:8px 12px;border-radius:10px;box-shadow:var(--sh);
+  white-space:nowrap;font-size:12px;font-weight:700;color:var(--text-2);
+  display:flex;align-items:center;gap:6px;}
+.mentor-info-name{font-size:clamp(28px,4vw,38px);font-weight:900;letter-spacing:-1px;
+  color:var(--text);line-height:1.1;margin-bottom:6px;}
+.mentor-info-name .hl{color:var(--blue);}
+.mentor-role-tag{color:var(--blue);font-size:14px;font-weight:700;margin-bottom:18px;}
+.mentor-bio{font-size:14.5px;color:var(--text-2);line-height:1.8;margin-bottom:24px;}
+.mentor-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+.kpi{background:var(--off);border:1.5px solid var(--bdr);border-radius:var(--r);
+  padding:14px 12px;text-align:center;transition:all .2s;}
+.kpi:hover{border-color:rgba(27,79,228,.25);background:var(--blue-xl);}
+.kpi-n{font-size:24px;font-weight:900;color:var(--blue);display:block;letter-spacing:-1px;}
+.kpi-l{font-size:11.5px;color:var(--text-3);margin-top:3px;}
+
+/* ═══════════════════════════════════════ NEWS TICKER */
+.news-sec{background:var(--off);padding:60px 0;}
+.news-hd{max-width:1140px;margin:0 auto 24px;padding:0 24px;}
+.ticker-wrap{overflow:hidden;position:relative;}
+.ticker-wrap::before,.ticker-wrap::after{content:'';position:absolute;top:0;bottom:0;width:100px;z-index:2;pointer-events:none;}
+.ticker-wrap::before{left:0;background:linear-gradient(90deg,var(--off),transparent);}
+.ticker-wrap::after{right:0;background:linear-gradient(270deg,var(--off),transparent);}
+.ticker-row{display:flex;gap:14px;animation:troll 30s linear infinite;width:max-content;padding:4px 24px;}
+.ticker-row:hover{animation-play-state:paused;}
+@keyframes troll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.ncard{flex-shrink:0;width:244px;background:var(--white);border:1.5px solid var(--bdr);
+  border-radius:var(--r-lg);padding:16px;box-shadow:var(--sh);transition:all .2s;}
+.ncard:hover{border-color:rgba(27,79,228,.2);transform:translateY(-2px);}
+.ncard-tag{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--blue);margin-bottom:8px;}
+.ncard p{font-size:13px;color:var(--text-2);line-height:1.6;margin-bottom:9px;}
+.ncard a{font-size:11px;color:var(--text-4);transition:color .15s;}
+.ncard a:hover{color:var(--blue);}
+
+/* ═══════════════════════════════════════ CURRICULUM */
+.cur-sec{background:var(--white);}
+.cur-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:40px;}
+.lesson{background:var(--white);border:1.5px solid var(--bdr);border-radius:var(--r-lg);
+  padding:24px 20px;box-shadow:var(--sh);transition:all .25s;position:relative;overflow:hidden;}
+.lesson-bar{position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--blue),var(--blue-2));
+  transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.4,0,.2,1);}
+.lesson:hover{border-color:rgba(27,79,228,.25);transform:translateY(-4px);box-shadow:var(--sh-lg);}
+.lesson:hover .lesson-bar{transform:scaleX(1);}
+.lesson-badge{display:inline-flex;align-items:center;justify-content:center;
+  width:32px;height:32px;background:var(--blue);color:#fff;
+  font-size:13px;font-weight:800;border-radius:9px;margin-bottom:12px;}
+.lesson h3{font-size:15px;font-weight:700;color:var(--text);margin-bottom:12px;line-height:1.3;letter-spacing:-.2px;}
+.lpts{list-style:none;}
+.lpts li{font-size:13px;color:var(--text-3);padding:6px 0;
+  display:flex;gap:9px;align-items:flex-start;border-bottom:1px solid var(--bdr);}
+.lpts li:last-child{border-bottom:none;}
+.lpts li::before{content:'→';color:var(--blue);font-size:11px;flex-shrink:0;margin-top:3px;font-weight:700;}
+
+/* ═══════════════════════════════════════ FIT CHECK */
+.fit-sec{background:var(--off);}
+.fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px;}
+.fit-card{border-radius:var(--r-lg);padding:28px 24px;box-shadow:var(--sh);}
+.fit-card.no{background:#FEF2F2;border:1.5px solid #FECACA;}
+.fit-card.yes{background:#F0FDF4;border:1.5px solid #BBF7D0;}
+.fit-head{font-size:17px;font-weight:800;margin-bottom:16px;letter-spacing:-.2px;}
+.fit-card.no .fit-head{color:var(--red);}
+.fit-card.yes .fit-head{color:#059669;}
+.flist{list-style:none;}
+.flist li{font-size:14px;color:var(--text-2);padding:9px 0;
+  border-bottom:1px solid rgba(0,0,0,.05);display:flex;gap:11px;align-items:flex-start;line-height:1.5;}
+.flist li:last-child{border-bottom:none;}
+
+/* ═══════════════════════════════════════ CERTIFICATE */
+.cert-sec{background:var(--white);}
+.cert-outer{text-align:center;margin-top:40px;}
+.cert-card{display:inline-block;position:relative;overflow:hidden;
+  background:linear-gradient(145deg,#0D1B54,#1240C7,#1B4FE4);
+  border-radius:var(--r-xl);padding:48px 64px;
+  box-shadow:0 24px 80px rgba(27,79,228,.3);}
+.cert-lines{position:absolute;inset:0;pointer-events:none;
+  background-image:repeating-linear-gradient(0deg,transparent,transparent 28px,rgba(255,255,255,.03) 28px,rgba(255,255,255,.03) 29px);}
+.cert-c{position:absolute;width:46px;height:46px;border-style:solid;
+  border-color:rgba(255,255,255,.2);border-width:0;}
+.cert-c.tl{top:18px;left:18px;border-top-width:2px;border-left-width:2px;border-radius:4px 0 0 0;}
+.cert-c.tr{top:18px;right:18px;border-top-width:2px;border-right-width:2px;border-radius:0 4px 0 0;}
+.cert-c.bl{bottom:18px;left:18px;border-bottom-width:2px;border-left-width:2px;border-radius:0 0 0 4px;}
+.cert-c.br{bottom:18px;right:18px;border-bottom-width:2px;border-right-width:2px;border-radius:0 0 4px 0;}
+.cert-in{position:relative;z-index:1;}
+.cert-icon{font-size:50px;display:block;margin-bottom:10px;}
+.cert-card h3{font-size:22px;font-weight:900;color:#fff;margin-bottom:8px;letter-spacing:-.3px;}
+.cert-card p{font-size:13.5px;color:rgba(255,255,255,.7);margin-bottom:14px;line-height:1.6;}
+.cert-brand{font-size:16px;font-weight:900;color:rgba(255,255,255,.9);letter-spacing:.5px;}
+.cert-learners{display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:30px;padding:7px 16px;margin-top:16px;}
+.cert-av-stack{display:flex;}
+.cert-av{width:22px;height:22px;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);
+  margin-left:-6px;font-size:9px;display:flex;align-items:center;justify-content:center;
+  color:#fff;font-weight:700;}
+.cert-av:first-child{margin-left:0;}
+.cert-av-1{background:linear-gradient(135deg,#6366F1,#4F46E5);}
+.cert-av-2{background:linear-gradient(135deg,#10B981,#059669);}
+.cert-av-3{background:linear-gradient(135deg,#F59E0B,#D97706);}
+.cert-av-4{background:linear-gradient(135deg,#EF4444,#DC2626);}
+.cert-learners-text{font-size:12px;color:rgba(255,255,255,.85);font-weight:600;}
+.cert-learners-text strong{color:#FCD34D;}
+
+/* ═══════════════════════════════════════ TESTIMONIALS */
+.testi-ph{background:var(--blue-xl);border:1.5px dashed rgba(27,79,228,.25);
+  border-radius:var(--r-lg);padding:36px;text-align:center;margin-top:40px;}
+.testi-stars{font-size:20px;margin-bottom:10px;}
+.testi-ph p{font-size:15px;color:var(--text-2);}
+.testi-ph strong{color:var(--blue);}
+
+/* ═══════════════════════════════════════ FAQ — PROFESSIONAL REDESIGN */
+.faq-sec{background:var(--off);}
+.faq-list{max-width:720px;margin:44px auto 0;}
+.faq-item{
+  background:var(--white);
+  border:1.5px solid var(--bdr);
+  border-radius:var(--r-lg);
+  margin-bottom:10px;
+  overflow:hidden;
+  box-shadow:var(--sh);
+  transition:border-color .2s, box-shadow .2s;}
+.faq-item.open{border-color:rgba(27,79,228,.3);box-shadow:0 4px 20px rgba(27,79,228,.1);}
+.faq-btn{
+  width:100%;background:transparent;border:none;
+  font-family:'Inter',sans-serif;font-size:15px;font-weight:600;
+  color:var(--text);text-align:left;padding:18px 20px;
+  cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:16px;transition:background .15s;}
+.faq-btn:hover{background:var(--blue-xl);}
+.faq-item.open .faq-btn{background:var(--blue-xl);color:var(--blue);}
+
+/* Professional +/× icon */
+.faq-toggle{
+  width:28px;height:28px;border-radius:8px;flex-shrink:0;
+  border:1.5px solid var(--bdr);background:var(--white);
+  display:flex;align-items:center;justify-content:center;
+  transition:all .25s cubic-bezier(.4,0,.2,1);position:relative;}
+.faq-toggle::before,.faq-toggle::after{
+  content:'';position:absolute;background:var(--text-3);
+  border-radius:2px;transition:all .25s cubic-bezier(.4,0,.2,1);}
+.faq-toggle::before{width:12px;height:1.5px;}
+.faq-toggle::after{width:1.5px;height:12px;}
+.faq-item.open .faq-toggle{background:var(--blue);border-color:var(--blue);transform:rotate(45deg);}
+.faq-item.open .faq-toggle::before,.faq-item.open .faq-toggle::after{background:#fff;}
+
+.faq-ans{font-size:14px;color:var(--text-3);line-height:1.75;
+  padding:0 20px;max-height:0;overflow:hidden;transition:all .35s cubic-bezier(.4,0,.2,1);}
+.faq-item.open .faq-ans{max-height:180px;padding:0 20px 18px;}
+
+/* ═══════════════════════════════════════ FINAL CTA */
+.cta-sec{
+  background:linear-gradient(145deg,#0D1B54 0%,#1240C7 40%,#1B4FE4 70%,#2460F8 100%);
+  padding:80px 24px;text-align:center;position:relative;overflow:hidden;}
+.cta-sec::before{content:'';position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:30px 30px;}
+.cta-sec h2{font-size:clamp(26px,4vw,48px);font-weight:900;color:#fff;
+  letter-spacing:-1px;margin-bottom:12px;position:relative;z-index:1;}
+.cta-sec h2 em{font-style:normal;background:linear-gradient(90deg,#FCD34D,#F59E0B);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.cta-sec p{font-size:16px;color:rgba(255,255,255,.75);margin-bottom:26px;position:relative;z-index:1;}
+.cta-chips{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-bottom:30px;position:relative;z-index:1;}
+.cta-chip{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  color:#fff;font-size:12.5px;font-weight:600;padding:7px 14px;border-radius:30px;
+  display:flex;align-items:center;gap:5px;}
+.btn-cta{display:inline-flex;align-items:center;gap:9px;
+  background:linear-gradient(135deg,var(--orange),#E55A00);color:#fff;
+  font-family:'Inter',sans-serif;font-size:16px;font-weight:700;
+  padding:15px 40px;border-radius:11px;border:none;cursor:pointer;
+  transition:all .2s;box-shadow:0 6px 24px rgba(255,107,0,.4);position:relative;z-index:1;}
+.btn-cta:hover{transform:translateY(-3px);box-shadow:0 12px 36px rgba(255,107,0,.45);}
+
+/* ═══════════════════════════════════════ STICKY BAR */
+.sticky-bar{
+  position:fixed;bottom:0;left:0;right:0;z-index:999;
+  background:rgba(255,255,255,.97);backdrop-filter:blur(16px);
+  border-top:1px solid var(--bdr);box-shadow:0 -4px 24px rgba(0,0,0,.1);
+  padding:10px 24px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  transform:translateY(100%);transition:transform .35s cubic-bezier(.4,0,.2,1);}
+.sticky-bar.show{transform:translateY(0);}
+.sticky-label{font-size:14px;font-weight:700;color:var(--text);letter-spacing:-.2px;}
+.sticky-meta{font-size:12px;color:var(--text-3);}
+.btn-sticky{background:linear-gradient(135deg,var(--orange),#E55A00);color:#fff;
+  font-size:13px;font-weight:700;padding:10px 22px;border-radius:8px;
+  white-space:nowrap;box-shadow:0 2px 8px rgba(255,107,0,.3);transition:all .2s;}
+.btn-sticky:hover{transform:translateY(-1px);box-shadow:0 5px 16px rgba(255,107,0,.35);}
+
+/* ═══════════════════════════════════════ ANIMATIONS */
+.fade-up{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease;}
+.fade-up.visible{opacity:1;transform:translateY(0);}
+.fade-left{opacity:0;transform:translateX(-22px);transition:opacity .6s ease,transform .6s ease;}
+.fade-left.visible{opacity:1;transform:translateX(0);}
+.fade-right{opacity:0;transform:translateX(22px);transition:opacity .6s ease,transform .6s ease;}
+.fade-right.visible{opacity:1;transform:translateX(0);}
+.zoom-in{opacity:0;transform:scale(.95);transition:opacity .6s ease,transform .6s ease;}
+.zoom-in.visible{opacity:1;transform:scale(1);}
+.d1{transition-delay:.08s}.d2{transition-delay:.14s}.d3{transition-delay:.2s}
+.d4{transition-delay:.26s}.d5{transition-delay:.32s}
+
+/* ═══════════════════════════════════════ RESPONSIVE */
+/* Tablet 768–1023px */
+@media(max-width:1023px){
+  .hero-inner{grid-template-columns:1fr;gap:36px;}
+  .hero{min-height:auto;padding:44px 20px 48px;}
+  .reg-card{max-width:520px;margin:0 auto;}
+  .mentor-layout{grid-template-columns:1fr;gap:36px;}
+  .mentor-card-wrap{display:none;}
+  .cd-grid{gap:10px;}
+  .cd-num{font-size:clamp(32px,7vw,48px);}
+  .cert-card{padding:40px 40px;}
+}
+
+/* Mobile <768px */
+@media(max-width:767px){
+  /* topbar */
+  .topbar{display:none;}
+
+  /* hero */
+  .hero{padding:32px 16px 40px;}
+  .hero h1{font-size:clamp(30px,8.5vw,42px);letter-spacing:-1.5px;}
+  .hero-sub{font-size:14.5px;}
+  .event-pills{gap:8px;}
+  .pill{padding:8px 12px;}
+  .pill-icon{font-size:15px;}
+  .pill-val{font-size:12.5px;}
+  .trust-sep{display:none;}
+  .trust-row{gap:10px;}
+  .trust-item{font-size:12px;}
+  .reg-counter{flex-wrap:wrap;}
+
+  /* reg card */
+  .reg-card{padding:24px 18px;}
+  .reg-card h3{font-size:15px;}
+
+  /* countdown */
+  .cd-section{padding:32px 16px;}
+  .cd-grid{grid-template-columns:repeat(2,1fr);gap:10px;}
+  .cd-unit{padding:18px 8px 14px;border-radius:12px;}
+  .cd-num{font-size:clamp(28px,10vw,44px);}
+  .cd-lbl{font-size:10px;}
+  .cd-event-strip{gap:6px;}
+  .cd-ev-chip{font-size:11.5px;padding:6px 12px;}
+  .cd-header h3{font-size:18px;}
+
+  /* sections */
+  .sec{padding:52px 16px;}
+  .ttl{font-size:clamp(22px,6.5vw,30px);}
+  .sub{font-size:14.5px;}
+
+  /* why */
+  .why-grid{grid-template-columns:1fr 1fr;gap:10px;}
+  .why-card{padding:18px 14px;}
+  .why-icon-box{width:38px;height:38px;font-size:17px;border-radius:9px;margin-bottom:10px;}
+  .why-card h3{font-size:13.5px;}
+  .why-card p{font-size:12px;}
+
+  /* mentor */
+  .mentor-kpis{grid-template-columns:repeat(3,1fr);}
+
+  /* curriculum */
+  .cur-grid{grid-template-columns:1fr;gap:12px;}
+
+  /* fit */
+  .fit-grid{grid-template-columns:1fr;gap:12px;}
+
+  /* cert */
+  .cert-card{padding:32px 20px;}
+  .cert-card h3{font-size:18px;}
+  .cert-icon{font-size:40px;}
+
+  /* faq */
+  .faq-btn{font-size:14px;padding:16px 16px;}
+  .faq-ans{font-size:13px;}
+
+  /* cta */
+  .cta-sec{padding:56px 16px;}
+  .cta-chips{gap:7px;}
+  .cta-chip{font-size:11.5px;padding:6px 12px;}
+  .btn-cta{font-size:15px;padding:14px 30px;}
+
+  /* sticky */
+  .sticky-bar{flex-direction:column;padding:10px 16px;gap:8px;}
+  .sticky-bar .sticky-label{font-size:13px;text-align:center;}
+  .btn-sticky{width:100%;text-align:center;padding:11px;}
+}
+
+/* Very small <400px */
+@media(max-width:400px){
+  .why-grid{grid-template-columns:1fr;}
+  .hero h1{font-size:28px;}
+  .cd-grid{grid-template-columns:repeat(2,1fr);}
+  .mentor-kpis{grid-template-columns:repeat(3,1fr);}
+}
+</style>
+</head>
+<body>
+
+<!-- TOP TICKER -->
+<div class="topbar">
+  <div class="topbar-track">
+    <div class="topbar-item"><span class="dot dot-g"></span> 3,852 learners already registered for this masterclass</div>
+    <div class="topbar-item"><span class="dot dot-y"></span> Certificate of Participation included for all attendees</div>
+    <div class="topbar-item"><span class="dot dot-g"></span> 26 March 2026 · 7:00 PM IST · Live Online · Completely FREE</div>
+    <div class="topbar-item"><span class="dot dot-y"></span> Only limited spots remaining — Register now to secure your seat</div>
+    <div class="topbar-item"><span class="dot dot-g"></span> Taught by Ayushi Jain — Lead Data Analyst at WsCube Tech</div>
+    <div class="topbar-item"><span class="dot dot-g"></span> 3,852 learners already registered for this masterclass</div>
+    <div class="topbar-item"><span class="dot dot-y"></span> Certificate of Participation included for all attendees</div>
+    <div class="topbar-item"><span class="dot dot-g"></span> 26 March 2026 · 7:00 PM IST · Live Online · Completely FREE</div>
+    <div class="topbar-item"><span class="dot dot-y"></span> Only limited spots remaining — Register now to secure your seat</div>
+    <div class="topbar-item"><span class="dot dot-g"></span> Taught by Ayushi Jain — Lead Data Analyst at WsCube Tech</div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="mesh"></div>
+  <div class="hero-dots"></div>
+  <div class="ring"></div>
+  <div class="ring"></div>
+  <div class="ring"></div>
+  <div class="hero-inner">
+
+    <!-- LEFT -->
+    <div>
+      <div class="hero-eyebrow">
+        <span class="live-dot"></span>
+        Free Live Masterclass &nbsp;·&nbsp; 26 March 2026
+      </div>
+      <div class="reg-counter">
+        <div class="avatar-stack">
+          <div class="av av-1">R</div>
+          <div class="av av-2">S</div>
+          <div class="av av-3">P</div>
+          <div class="av av-4">A</div>
+          <div class="av av-5">+</div>
+        </div>
+        <div class="reg-text"><strong id="regCount">3,852</strong> learners already registered</div>
+      </div>
+      <h1>
+        <span class="line-accent">Business Analyst</span><br/>
+        <span class="line-gold">Roadmap 2026</span><br/>
+        with AI Skills
+      </h1>
+      <p class="hero-sub">
+        The only FREE live session where you'll get a clear, step-by-step roadmap to launch your BA career — using real tools and AI skills that companies actually hire for.
+      </p>
+      <div class="event-pills">
+        <div class="pill">
+          <span class="pill-icon">📅</span>
+          <div><div class="pill-label">Date</div><div class="pill-val">26 March 2026</div></div>
+        </div>
+        <div class="pill">
+          <span class="pill-icon">🕖</span>
+          <div><div class="pill-label">Time (IST)</div><div class="pill-val">7:00 – 8:30 PM</div></div>
+        </div>
+        <div class="pill">
+          <span class="pill-icon">💻</span>
+          <div><div class="pill-label">Mode</div><div class="pill-val">Live Online</div></div>
+        </div>
+        <div class="pill pill-free">
+          <div><div class="pill-label" style="color:rgba(255,255,255,.65)">Entry</div><div class="pill-val">FREE</div></div>
+        </div>
+      </div>
+      <div class="trust-row">
+        <div class="trust-item"><span class="ti">✓</span> No prior experience needed</div>
+        <div class="trust-sep"></div>
+        <div class="trust-item"><span class="ti">✓</span> Certificate included</div>
+        <div class="trust-sep"></div>
+        <div class="trust-item"><span class="ti">✓</span> Beginner friendly</div>
+      </div>
+    </div>
+
+    <!-- RIGHT — registration card -->
+    <div id="register">
+      <div class="reg-card">
+        <div class="reg-card-label">🔥 Secure Your Seat</div>
+        <h3>Register for Free Now</h3>
+        <p class="reg-card-sub">Business Analyst Roadmap 2026 with AI Skills</p>
+        <div class="mentor-mini">
+          <div class="mentor-av">👩‍💼</div>
+          <div>
+            <div class="mentor-nm">Ayushi Jain</div>
+            <div class="mentor-rl">Lead Data Analyst · WsCube Tech</div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Full Name *</label>
+          <input class="form-input" type="text" placeholder="Enter your full name"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email Address *</label>
+          <input class="form-input" type="email" placeholder="Enter your email"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Phone Number *</label>
+          <input class="form-input" type="tel" placeholder="+91 XXXXX XXXXX"/>
+        </div>
+        <button class="btn-register" onclick="handleReg(this)">🚀 Register for Free →</button>
+        <p class="form-disclaimer"><strong>✓ 100% Free.</strong> No payment required. Joining link will be sent to your email.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- COUNTDOWN — REDESIGNED -->
+<section class="cd-section">
+  <div class="cd-inner-wrap">
+    <div class="cd-header fade-up">
+      <div class="cd-header-tag"><span class="pulse-ring"></span> Session begins in</div>
+      <h3>Don't Miss the Live Masterclass</h3>
+      <p>26 March 2026 · 7:00 PM – 8:30 PM IST</p>
+    </div>
+    <div class="cd-grid fade-up d2">
+      <div class="cd-unit">
+        <span class="cd-num" id="cd-d">00</span>
+        <div class="cd-lbl">Days</div>
+      </div>
+      <div class="cd-unit">
+        <span class="cd-num" id="cd-h">00</span>
+        <div class="cd-lbl">Hours</div>
+      </div>
+      <div class="cd-unit">
+        <span class="cd-num" id="cd-m">00</span>
+        <div class="cd-lbl">Minutes</div>
+      </div>
+      <div class="cd-unit">
+        <span class="cd-num" id="cd-s">00</span>
+        <div class="cd-lbl">Seconds</div>
+      </div>
+    </div>
+    <div class="cd-event-strip fade-up d3">
+      <div class="cd-ev-chip"><span class="chip-icon">📅</span> 26 March 2026</div>
+      <div class="cd-ev-chip"><span class="chip-icon">🕖</span> 7:00 PM IST</div>
+      <div class="cd-ev-chip"><span class="chip-icon">⏱️</span> 90 Minutes</div>
+      <div class="cd-ev-chip cd-ev-free"><span class="chip-icon">✅</span> Completely Free</div>
+      <div class="cd-ev-chip cd-ev-free"><span class="chip-icon">📜</span> Certificate Included</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY JOIN -->
+<section class="sec why-sec">
+  <div class="sec-in">
+    <div class="fade-up">
+      <div class="tag">Why Join</div>
+      <h2 class="ttl">Why This Masterclass is <span class="hl">Different</span></h2>
+      <p class="sub">Practical. Structured. Laser-focused on getting you job-ready — not just giving you more theory to forget.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade-up d1"><div class="why-icon-box">🧭</div><h3>Clear Career Direction</h3><p>A precise roadmap to start and grow as a BA in 2026 — no more confusion.</p></div>
+      <div class="why-card fade-up d2"><div class="why-icon-box">🗺️</div><h3>Step-by-Step Path</h3><p>Structured learning from zero to job-ready — always know what to focus on.</p></div>
+      <div class="why-card fade-up d3"><div class="why-icon-box">🛠️</div><h3>Real-World Tools</h3><p>Excel, SQL, Power BI, and AI tools that hiring managers actually look for.</p></div>
+      <div class="why-card fade-up d4"><div class="why-icon-box">💼</div><h3>Job Readiness Focus</h3><p>Portfolio projects, resume tips, and interview prep to land your first BA role.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MENTOR -->
+<section class="sec mentor-sec">
+  <div class="sec-in">
+    <div class="mentor-layout">
+      <div class="mentor-card-wrap fade-left">
+        <div class="mentor-img-card">👩‍💼
+          <div class="mentor-float-2">⭐ Lead Data Analyst</div>
+        </div>
+        <div class="mentor-float-1">WsCube Tech</div>
+      </div>
+      <div class="fade-right">
+        <div class="tag">Your Mentor</div>
+        <h2 class="mentor-info-name">Ayushi <span class="hl">Jain</span></h2>
+        <div class="mentor-role-tag">Lead Data Analyst · WsCube Tech</div>
+        <p class="mentor-bio">Ayushi is a seasoned data analytics professional with hands-on experience turning real business problems into data-driven solutions. She has personally trained thousands of students and working professionals to make confident transitions into analytics careers — with structure, clarity, and practical skills that actually get them hired.</p>
+        <div class="mentor-kpis">
+          <div class="kpi"><span class="kpi-n" data-target="10000">0</span><div class="kpi-l">Students Trained</div></div>
+          <div class="kpi"><span class="kpi-n" data-target="5">0</span><div class="kpi-l">Years Experience</div></div>
+          <div class="kpi"><span class="kpi-n" data-target="50">0</span><div class="kpi-l">Live Sessions</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS TICKER -->
+<section class="news-sec">
+  <div class="news-hd fade-up">
+    <div class="tag">Industry Pulse</div>
+    <h2 class="ttl">Business Analytics is the <span class="hl-o">Most In-Demand</span> Function Right Now</h2>
+    <p class="sub">Data, AI, and analytics are reshaping every industry — the demand for skilled BAs has never been higher.</p>
+  </div>
+  <div class="ticker-wrap">
+    <div class="ticker-row">
+      <div class="ncard"><div class="ncard-tag">📊 LinkedIn Jobs</div><p>Demand for business analysts is rising rapidly across all major industries worldwide.</p><a href="https://www.linkedin.com/jobs" target="_blank">linkedin.com/jobs ↗</a></div>
+      <div class="ncard"><div class="ncard-tag">🤖 WEF Report</div><p>AI tools are enabling companies to make faster, smarter decisions at every level of business.</p><a href="https://www.weforum.org" target="_blank">weforum.org ↗</a></div>
+      <div class="ncard"><div class="ncard-tag">🏢 MarketWatch</div><p>Organizations across all sectors are building and expanding dedicated data analytics teams.</p><a href="https://www.marketwatch.com" target="_blank">marketwatch.com ↗</a></div>
+      <div class="ncard"><div class="ncard-tag">🔥 WEF Skills 2025</div><p>Analytics and AI skills consistently rank among the top five most in-demand hiring skills globally.</p><a href="https://www.weforum.org" target="_blank">weforum.org ↗</a></div>
+      <div class="ncard"><div class="ncard-tag">🌐 Fortune Insights</div><p>Every industry — from healthcare to fintech — needs professionals who can understand and act on data.</p><a href="https://www.fortunebusinessinsights.com" target="_blank">fortunebusinessinsights.com ↗</a></div>
+      <div class="ncard"><div class="ncard-tag">📊 LinkedIn Jobs</div><p>Demand for business analysts is rising rapidly across all major industries worldwide.</p><a href="https://www.linkedin.com/jobs" target="_blank">linkedin.com/jobs ↗</a></div>
+      <div class="ncard"><div class="ncard-tag">🤖 WEF Report</div><p>AI tools are enabling companies to make faster, smarter decisions at every level of business.</p><a href="https://www.weforum.org" target="_blank">weforum.org ↗</a></div>
+      <div class="ncard"><div class="ncard-tag">🏢 MarketWatch</div><p>Organizations across all sectors are building and expanding dedicated data analytics teams.</p><a href="https://www.marketwatch.com" target="_blank">marketwatch.com ↗</a></div>
+      <div class="ncard"><div class="ncard-tag">🔥 WEF Skills 2025</div><p>Analytics and AI skills consistently rank among the top five most in-demand hiring skills globally.</p><a href="https://www.weforum.org" target="_blank">weforum.org ↗</a></div>
+      <div class="ncard"><div class="ncard-tag">🌐 Fortune Insights</div><p>Every industry — from healthcare to fintech — needs professionals who can understand and act on data.</p><a href="https://www.fortunebusinessinsights.com" target="_blank">fortunebusinessinsights.com ↗</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- CURRICULUM -->
+<section class="sec cur-sec" id="curriculum">
+  <div class="sec-in">
+    <div class="ctr fade-up">
+      <div class="tag">What You'll Learn</div>
+      <h2 class="ttl">Power-Packed <span class="hl">90-Minute</span> Curriculum</h2>
+      <p class="sub">4 laser-focused lessons — everything you need to go from confused beginner to confident BA job applicant.</p>
+    </div>
+    <div class="cur-grid">
+      <div class="lesson fade-up d1">
+        <div class="lesson-bar"></div>
+        <div class="lesson-badge">01</div>
+        <h3>Role of a Business Analyst in 2026</h3>
+        <ul class="lpts">
+          <li>What BAs actually do in real companies day-to-day</li>
+          <li>Skills that real job descriptions ask for</li>
+          <li>How AI is reshaping the BA role right now</li>
+        </ul>
+      </div>
+      <div class="lesson fade-up d2">
+        <div class="lesson-bar"></div>
+        <div class="lesson-badge">02</div>
+        <h3>Tools You Need to Learn</h3>
+        <ul class="lpts">
+          <li>Excel, SQL, Power BI — what to actually focus on</li>
+          <li>Which AI tools to add to your workflow</li>
+          <li>How to understand data in a business context</li>
+        </ul>
+      </div>
+      <div class="lesson fade-up d3">
+        <div class="lesson-bar"></div>
+        <div class="lesson-badge">03</div>
+        <h3>Building Projects for Your Portfolio</h3>
+        <ul class="lpts">
+          <li>Beginner-friendly projects that impress recruiters</li>
+          <li>How to present work on LinkedIn and resume</li>
+          <li>Common mistakes that kill your first impression</li>
+        </ul>
+      </div>
+      <div class="lesson fade-up d4">
+        <div class="lesson-bar"></div>
+        <div class="lesson-badge">04</div>
+        <h3>Career Roadmap to Get Hired</h3>
+        <ul class="lpts">
+          <li>A realistic 3–6 month plan you can start today</li>
+          <li>Resume writing and interview prep that works</li>
+          <li>How to land jobs and internships as a fresher</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIT CHECK -->
+<section class="sec fit-sec">
+  <div class="sec-in">
+    <div class="ctr fade-up">
+      <div class="tag">Clarity Check</div>
+      <h2 class="ttl">Is This Masterclass <span class="hl">For You?</span></h2>
+    </div>
+    <div class="fit-grid">
+      <div class="fit-card no fade-up d2">
+        <div class="fit-head">❌ Not for you if...</div>
+        <ul class="flist">
+          <li><span>—</span>You are already an experienced Business Analyst</li>
+          <li><span>—</span>You want advanced coding or ML sessions</li>
+          <li><span>—</span>You are only looking for theory</li>
+          <li><span>—</span>You are not planning to work in analytics</li>
+        </ul>
+      </div>
+      <div class="fit-card yes fade-up d3">
+        <div class="fit-head">✅ Perfect for you if...</div>
+        <ul class="flist">
+          <li><span>→</span>You want to start a Business Analyst career</li>
+          <li><span>→</span>You are confused about what to learn first</li>
+          <li><span>→</span>You want a clear, structured roadmap</li>
+          <li><span>→</span>You prefer practical, job-oriented learning</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATE -->
+<section class="sec cert-sec">
+  <div class="sec-in">
+    <div class="ctr fade-up">
+      <div class="tag">Recognition</div>
+      <h2 class="ttl">Walk Away with a <span class="hl">Certificate</span></h2>
+      <p class="sub">Receive an official WsCube Tech participation certificate — shareable on LinkedIn.</p>
+    </div>
+    <div class="cert-outer zoom-in">
+      <div class="cert-card">
+        <div class="cert-lines"></div>
+        <div class="cert-c tl"></div><div class="cert-c tr"></div>
+        <div class="cert-c bl"></div><div class="cert-c br"></div>
+        <div class="cert-in">
+          <span class="cert-icon">🏆</span>
+          <h3>Certificate of Participation</h3>
+          <p>Business Analyst Roadmap 2026 with AI Skills<br/>Live Masterclass · 26 March 2026</p>
+          <div class="cert-brand">WsCube Tech</div>
+          <div class="cert-learners">
+            <div class="cert-av-stack">
+              <div class="cert-av cert-av-1">R</div>
+              <div class="cert-av cert-av-2">S</div>
+              <div class="cert-av cert-av-3">P</div>
+              <div class="cert-av cert-av-4">A</div>
+            </div>
+            <div class="cert-learners-text"><strong>3,852 learners</strong> already registered</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec" style="background:var(--off);">
+  <div class="sec-in">
+    <div class="ctr fade-up">
+      <div class="tag">Still Thinking?</div>
+      <h2 class="ttl">Join <span class="hl">Thousands</span> Who Already Said Yes</h2>
+    </div>
+    <div class="testi-ph fade-up d2">
+      <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+      <p>Thousands of WsCube Tech students have already transformed their careers through our masterclasses.<br/><strong>Register today and become the next success story.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec faq-sec">
+  <div class="sec-in">
+    <div class="ctr fade-up">
+      <div class="tag">Got Questions?</div>
+      <h2 class="ttl">Frequently Asked <span class="hl">Questions</span></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item fade-up d1">
+        <button class="faq-btn" onclick="fq(this)">
+          How will I receive the joining link?
+          <span class="faq-toggle"></span>
+        </button>
+        <div class="faq-ans">You will receive the joining link on your registered email address right after completing registration. Check your inbox (and spam folder) if you don't see it.</div>
+      </div>
+      <div class="faq-item fade-up d2">
+        <button class="faq-btn" onclick="fq(this)">
+          Is the session live or recorded?
+          <span class="faq-toggle"></span>
+        </button>
+        <div class="faq-ans">This is a fully live masterclass — you will interact with Ayushi in real time, ask questions, and get answers on the spot. It is not a pre-recorded video.</div>
+      </div>
+      <div class="faq-item fade-up d3">
+        <button class="faq-btn" onclick="fq(this)">
+          Do I need prior experience?
+          <span class="faq-toggle"></span>
+        </button>
+        <div class="faq-ans">Zero prior experience needed. This session is specifically designed for students, freshers, and people looking to switch into analytics for the first time.</div>
+      </div>
+      <div class="faq-item fade-up d4">
+        <button class="faq-btn" onclick="fq(this)">
+          Will I get a certificate?
+          <span class="faq-toggle"></span>
+        </button>
+        <div class="faq-ans">Yes — all attendees receive an official WsCube Tech certificate of participation after the session, which is shareable directly on LinkedIn.</div>
+      </div>
+      <div class="faq-item fade-up d5">
+        <button class="faq-btn" onclick="fq(this)">
+          How long is the session?
+          <span class="faq-toggle"></span>
+        </button>
+        <div class="faq-ans">The masterclass runs for 90 minutes — structured, practical, and packed with actionable takeaways you can apply the very next day.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="cta-sec">
+  <h2 class="fade-up">Start Your <em>BA Career</em> Tonight</h2>
+  <p class="fade-up d2">26 March 2026 · 7:00 PM IST · 90 Minutes · 100% Free · Certificate Included</p>
+  <div class="cta-chips fade-up d3">
+    <div class="cta-chip">✅ Completely Free</div>
+    <div class="cta-chip">📜 Certificate Included</div>
+    <div class="cta-chip">🎯 Beginner Friendly</div>
+    <div class="cta-chip">💻 Live Online</div>
+    <div class="cta-chip">⏰ Only 90 Minutes</div>
+  </div>
+  <a class="btn-cta fade-up d4" href="#register">🚀 Register for Free Now</a>
+</section>
+
+<!-- STICKY BAR -->
+<div class="sticky-bar" id="stickyBar">
+  <div>
+    <div class="sticky-label">Business Analyst Roadmap 2026 with AI Skills</div>
+    <div class="sticky-meta">26 March · 7:00 PM IST · FREE · Certificate Included</div>
+  </div>
+  <a class="btn-sticky" href="#register">Register for Free →</a>
+</div>
+
+<script>
+/* COUNTDOWN */
+function tick(){
+  const end=new Date('2026-03-26T13:30:00Z').getTime();
+  const diff=Math.max(0,end-Date.now());
+  const pad=n=>String(Math.floor(n)).padStart(2,'0');
+  document.getElementById('cd-d').textContent=pad(diff/864e5);
+  document.getElementById('cd-h').textContent=pad((diff%864e5)/36e5);
+  document.getElementById('cd-m').textContent=pad((diff%36e5)/6e4);
+  document.getElementById('cd-s').textContent=pad((diff%6e4)/1e3);
+}
+tick();setInterval(tick,1000);
+
+/* COUNTER ANIMATION */
+function animCounter(el){
+  const target=parseInt(el.dataset.target);
+  const start=Date.now();const dur=1800;
+  const run=()=>{
+    const p=Math.min(1,(Date.now()-start)/dur);
+    const ease=1-Math.pow(1-p,3);
+    const val=Math.floor(ease*target);
+    if(target>=1000000) el.textContent=(val/1e6).toFixed(1)+'M+';
+    else if(target>=10000) el.textContent=(Math.floor(val/1000))+'K+';
+    else el.textContent=val+(p>=1?'+':'');
+    if(p<1)requestAnimationFrame(run);
+  };
+  requestAnimationFrame(run);
+}
+
+/* SCROLL OBSERVER */
+const io=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.classList.add('visible');
+      if(e.target.dataset.target) animCounter(e.target);
+      e.target.querySelectorAll('[data-target]').forEach(animCounter);
+      io.unobserve(e.target);
+    }
+  });
+},{threshold:0.15});
+document.querySelectorAll('.fade-up,.fade-left,.fade-right,.zoom-in').forEach(el=>io.observe(el));
+
+/* FAQ — professional toggle */
+function fq(btn){
+  const item=btn.closest('.faq-item');
+  const was=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+  if(!was)item.classList.add('open');
+}
+
+/* STICKY */
+window.addEventListener('scroll',()=>{
+  document.getElementById('stickyBar').classList.toggle('show',window.scrollY>700);
+},{passive:true});
+
+/* REG COUNTER social proof */
+let rc=3852;
+setInterval(()=>{
+  if(Math.random()<0.35){rc+=Math.floor(Math.random()*2)+1;document.getElementById('regCount').textContent=rc.toLocaleString();}
+},7000);
+
+/* REGISTER FORM */
+function handleReg(btn){
+  const card=btn.closest('.reg-card');
+  const name=card.querySelector('input[type=text]').value.trim();
+  const email=card.querySelector('input[type=email]').value.trim();
+  const phone=card.querySelector('input[type=tel]').value.trim();
+  if(!name||!email||!phone){
+    btn.innerHTML='⚠️ Please fill all fields';
+    btn.style.background='linear-gradient(135deg,#EF4444,#DC2626)';
+    setTimeout(()=>{btn.innerHTML='🚀 Register for Free →';btn.style.background='';},2200);
+    return;
+  }
+  btn.innerHTML='✅ Registered! Check your email';
+  btn.style.background='linear-gradient(135deg,#10B981,#059669)';
+  btn.disabled=true;
+}
+</script>
+</body>
+</html>
